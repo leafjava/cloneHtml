@@ -1,0 +1,21 @@
+<svg fill="none" height="80" id="svg-1606749207_2220" viewbox="0 0 230 80" width="230">
+<mask height="16" id="svg-1606749207_2220_mask0_13878_5715" maskunits="userSpaceOnUse" style="mask-type:luminance" width="130" x="68" y="31">
+<path d="M197.394 31.9907H68.6575V46.8875H197.394V31.9907Z" fill="white" style="fill:white;fill-opacity:1;"></path>
+</mask>
+<g mask="url(#svg-1606749207_2220_mask0_13878_5715)">
+<path d="M78.1184 46.8872L72.0077 35.3845V46.8872H68.6575V31.9922H73.9056L79.551 42.5253L85.1975 31.9922H90.3752V46.8872H87.0017V35.3845L80.9098 46.8872H78.1184Z" fill="white" style="fill:white;fill-opacity:1;"></path>
+<path d="M100.985 46.8866H97.5401V31.9912H100.985V46.8866Z" fill="white" style="fill:white;fill-opacity:1;"></path>
+<path d="M107.712 39.9402H118.091C120.105 39.9402 121.254 39.0435 121.254 37.4924C121.254 35.9174 120.105 35.0206 118.091 35.0206H107.712V31.9912H118.274C122.093 31.9912 124.671 33.8814 124.671 37.4684C124.671 40.1337 123.172 41.9067 120.782 42.5815L125.073 46.8866H121.112L117.151 42.9207H111.153V46.8866H107.709L107.712 39.9402Z" fill="white" style="fill:white;fill-opacity:1;"></path>
+<path d="M139.191 35.506L132.467 46.8863H128.789L137.27 31.9907H141.135L149.616 46.8863H145.89L139.191 35.506Z" fill="white" style="fill:white;fill-opacity:1;"></path>
+<path d="M171.689 46.8866H168.643L157.655 36.5228V46.8866H154.329V31.9912H157.843L168.339 41.7781V31.9912H171.689V46.8866Z" fill="white" style="fill:white;fill-opacity:1;"></path>
+<path d="M186.97 35.506L180.246 46.8863H176.568L185.049 31.9907H188.914L197.396 46.8863H193.671L186.97 35.506Z" fill="white" style="fill:white;fill-opacity:1;"></path>
+</g>
+<g clip-path="url(#svg-1606749207_2220_clip0_13878_5715)">
+<path clip-rule="evenodd" d="M56.4964 50.0802C57.9347 47.9987 58.7782 45.4673 58.7782 42.737C58.7782 35.6397 53.0785 29.8862 46.0476 29.8862C39.0167 29.8862 33.317 35.6397 33.317 42.737C33.317 45.4673 34.1606 47.9987 35.5988 50.0802C37.8993 46.7509 41.7215 44.5727 46.0476 44.5727C50.3737 44.5727 54.1959 46.7509 56.4964 50.0802Z" fill="white" fill-rule="evenodd" style="fill:white;fill-opacity:1;"></path>
+</g>
+<defs>
+<clippath id="svg-1606749207_2220_clip0_13878_5715">
+<rect fill="white" height="20.1939" style="fill:white;fill-opacity:1;" transform="translate(33.3162 29.8867)" width="26.0838"></rect>
+</clippath>
+</defs>
+</svg>

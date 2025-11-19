@@ -1,3 +1,6 @@
 venv/
-theo_clone/
 __pycache__/
+
+# 忽略 theo_clone 文件夹中的 .mp4 和 .mjs 文件
+theo_clone/**/*.mp4
+# theo_clone/**/*.mjs
